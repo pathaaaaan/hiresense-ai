@@ -66,3 +66,7 @@ Thumbs.db
 uploads/
 *.pdf
 !sample-data/*.pdf
+
+.venv/
+.env
+node_modules/
